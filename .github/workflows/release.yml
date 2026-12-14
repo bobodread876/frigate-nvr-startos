@@ -1,0 +1,12 @@
+name: Check release build
+
+on:
+  push:
+    tags:
+      - 'v*.*'
+
+jobs:
+  build:
+    permissions:
+      contents: read
+    uses: Start9Labs/start-technologies/.github/workflows/build.yml@master
